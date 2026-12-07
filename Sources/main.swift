@@ -92,11 +92,10 @@ enum Spotify {
 }
 
 enum MenuIcon {
-    /// Template speaker glyph; `slashed` swaps the sound waves for a cross.
+    /// Template "spot speaker" glyph; `slashed` swaps the sound waves for a cross.
     static func image(slashed: Bool) -> NSImage {
         let image = NSImage(size: NSSize(width: 18, height: 18), flipped: false) { rect in
-            NSColor.black.set()
-            Glyph.drawSpeaker(in: rect.insetBy(dx: 1, dy: 1), muted: slashed)
+            Glyph.draw(in: rect.insetBy(dx: 1, dy: 1), muted: slashed, style: .template)
             return true
         }
         image.isTemplate = true

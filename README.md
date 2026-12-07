@@ -31,6 +31,6 @@ tccutil reset AppleEvents com.bgoad.MuteAdSpot
 
 | Icon | Meaning |
 |---|---|
-| Speaker with waves | Spotify is playing |
-| Speaker with × | An ad is muted |
+| Disc with a speaker and sound waves | Spotify is playing |
+| Disc with a speaker and × | An ad is muted |
 | Dimmed | Spotify is paused, stopped or not running, or permission is missing |
